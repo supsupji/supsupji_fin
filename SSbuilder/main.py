@@ -26,7 +26,7 @@ def main():
     loader = data.DataLoader() 
     
     # Volatility (yfinance)
-    vol_dict = loader.get_volatility(tickers, end_date=start_date) #ticker별 stop_loss용 변동성 구하는 것임
+    vol_dict = loader.get_volatility(tickers, end_date=start_date) #ticker별 stop_loss 변동성을 말하는 것임. 
     
     
     
